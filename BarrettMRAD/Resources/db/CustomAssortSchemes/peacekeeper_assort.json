@@ -1,0 +1,84 @@
+{
+  "PEACEKEEPER": {
+  "items": [
+    {
+      "_id": "6b20073f24934787a0647a50",
+      "_tpl": "6b1fb2cdcf731bc9ea939d4a",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 1,
+        "UnlimitedCount": false,
+        "Repairable": {
+          "Durability": 100,
+          "MaxDurability": 100
+        },
+        "FireMode": {
+          "FireMode": "single"
+        },
+        "BuyRestrictionMax": 1
+      }
+    },
+    {
+      "_id": "6b20073d24934787a0647a0d",
+      "_tpl": "6b1fcc38cf731bc9ea939d50",
+      "parentId": "6b20073f24934787a0647a50",
+      "slotId": "mod_magazine"
+    },
+    {
+      "_id": "6b20073d24934787a0647a0e",
+      "_tpl": "6b1fb361cf731bc9ea939d4e",
+      "parentId": "6b20073f24934787a0647a50",
+      "slotId": "mod_pistol_grip",
+      "upd": {
+        "Foldable": {
+          "Folded": false
+        }
+      }
+    },
+    {
+      "_id": "6b20073d24934787a0647a0f",
+      "_tpl": "6b1fb348cf731bc9ea939d4c",
+      "parentId": "6b20073f24934787a0647a50",
+      "slotId": "mod_charge"
+    },
+    {
+      "_id": "6b20073d24934787a0647a10",
+      "_tpl": "55802f5d4bdc2dac148b458f",
+      "parentId": "6b20073f24934787a0647a50",
+      "slotId": "mod_pistol_grip_000"
+    },
+    {
+      "_id": "6b20073d24934787a0647a11",
+      "_tpl": "6b1fcce1cf731bc9ea939d58",
+      "parentId": "6b20073f24934787a0647a50",
+      "slotId": "mod_reciever"
+    },
+    {
+      "_id": "6b20073d24934787a0647a12",
+      "_tpl": "6b1fcc5acf731bc9ea939d56",
+      "parentId": "6b20073d24934787a0647a11",
+      "slotId": "mod_barrel"
+    },
+    {
+      "_id": "6b20073d24934787a0647a13",
+      "_tpl": "6b1fcd87cf731bc9ea939d5a",
+      "parentId": "6b20073d24934787a0647a12",
+      "slotId": "mod_muzzle"
+    }
+  ],
+  "barter_scheme": {
+    "6b20073f24934787a0647a50": [
+      [
+        {
+          "count": 1900,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ]
+  },
+  "loyal_level_items": {
+    "6b20073f24934787a0647a50": 4
+  }
+  }
+}
