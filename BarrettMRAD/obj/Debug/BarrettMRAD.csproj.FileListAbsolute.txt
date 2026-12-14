@@ -24,3 +24,10 @@ C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\obj\Debug\Barrett-MRAD.dll
 C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\obj\Debug\refint\Barrett-MRAD.dll
 C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\obj\Debug\Barrett-MRAD.pdb
 C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\obj\Debug\ref\Barrett-MRAD.dll
+C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\bin\Debug\-1.0.1\Resources\bundles.json
+C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\bin\Debug\-1.0.1\Resources\db\CustomAssortSchemes\peacekeeper_assort.json
+C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\bin\Debug\-1.0.1\Resources\db\CustomItems\MRAD.json
+C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\bin\Debug\-1.0.1\Barrett-MRAD.staticwebassets.endpoints.json
+C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\bin\Debug\-1.0.1\Barrett-MRAD.deps.json
+C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\bin\Debug\-1.0.1\Barrett-MRAD.dll
+C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\bin\Debug\-1.0.1\Barrett-MRAD.pdb

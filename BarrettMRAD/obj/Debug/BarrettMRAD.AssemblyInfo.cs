@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Barrett-MRAD")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.1.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.1+cb16769886d4663beaacb6362650f027e8632dad")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.1+1190afd82d27e965b7b0b1439c3f525dd3c47b9d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Barrett-MRAD")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Barrett-MRAD")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.1.0")]
