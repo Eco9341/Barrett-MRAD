@@ -1,4 +1,5 @@
 C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\bin\Debug\-1.0.0\Resources\bundles.json
+C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\bin\Debug\-1.0.0\Resources\db\CustomItems\MRAD.json
 C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\bin\Debug\-1.0.0\Barrett-MRAD.staticwebassets.endpoints.json
 C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\bin\Debug\-1.0.0\Barrett-MRAD.deps.json
 C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\bin\Debug\-1.0.0\Barrett-MRAD.dll
@@ -9,6 +10,7 @@ C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\obj\Debug\BarrettMRAD.GeneratedMSBui
 C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\obj\Debug\BarrettMRAD.AssemblyInfoInputs.cache
 C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\obj\Debug\BarrettMRAD.AssemblyInfo.cs
 C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\obj\Debug\BarrettMRAD.csproj.CoreCompileInputs.cache
+C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\obj\Debug\BarrettMRAD.sourcelink.json
 C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\obj\Debug\rjimswa.dswa.cache.json
 C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\obj\Debug\rjsmrazor.dswa.cache.json
 C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\obj\Debug\rjsmcshtml.dswa.cache.json
@@ -22,4 +24,3 @@ C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\obj\Debug\Barrett-MRAD.dll
 C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\obj\Debug\refint\Barrett-MRAD.dll
 C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\obj\Debug\Barrett-MRAD.pdb
 C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\obj\Debug\ref\Barrett-MRAD.dll
-C:\SPT 4.1\MOD_DEV\Barrett-MRAD\BarrettMRAD\bin\Debug\-1.0.0\Resources\db\CustomItems\MRAD.json
