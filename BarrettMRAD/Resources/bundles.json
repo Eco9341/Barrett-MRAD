@@ -1,0 +1,109 @@
+{
+    "manifest": [
+        {
+            "key": "Mods/MRAD/weapon_mrad_338_container.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "assets/content/weapons/weapon_root_anim_fix.bundle",
+                "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+                "assets/systems/effects/heathaze/defaultheathaze.bundle",
+                "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+                "assets/content/audio/weapons/generic",
+                "assets/content/audio/blendoptions/assets.bundle",
+                "assets/content/weapons/additional_hands/client_assets.bundle",
+                "Mods/MRAD/mrad_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MRAD/mrad_bolt.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MRAD/mrad_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MRAD/mrad_stock.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MRAD/mrad_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MRAD/mrad_10rd_mag.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MRAD/mrad_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MRAD/mrad_20_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MRAD/mrad_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MRAD/mrad_27_barrel.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MRAD/mrad_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MRAD/mrad_7rd_mag.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MRAD/mrad_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MRAD/mrad_flash_hider.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MRAD/mrad_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MRAD/mrad_muzzlebrake.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MRAD/mrad_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MRAD/mrad_receiver.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle",
+                "Mods/MRAD/mrad_textures.bundle"
+            ]
+        },
+        {
+            "key": "Mods/MRAD/mrad_textures.bundle",
+            "dependencyKeys": [
+                "shaders",
+                "cubemaps",
+                "assets/commonassets/physics/physicsmaterials.bundle"
+            ]
+        }
+    ]
+}
